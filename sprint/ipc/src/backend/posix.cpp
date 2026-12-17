@@ -2,6 +2,7 @@
 #include "sprint/ipc/backend/common.hpp"
 
 #include <cstring>
+#include <cerrno>
 #include <fcntl.h>
 #include <stdexcept>
 #include <sys/mman.h>

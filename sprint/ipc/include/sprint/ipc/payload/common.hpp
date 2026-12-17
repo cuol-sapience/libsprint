@@ -3,6 +3,7 @@
 
 #include <cstdint>
 #include <stdexcept>
+#include <string>
 namespace sprint::ipc {
 
 template <typename T> struct DefaultTypeTraits {

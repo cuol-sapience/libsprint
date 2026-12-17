@@ -6,6 +6,7 @@
 #include <cstdint>
 #include <pthread.h>
 #include <stdexcept>
+#include <string>
 #include <unistd.h>
 namespace sprint::ipc {
 
